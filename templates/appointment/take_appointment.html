@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+
+{% load bootstrap %}
+
+{% block title %} Take Appointment {% endblock %}
+
+{% block content %}
+<br><br><br><br><br><br>
+<div class="container">
+
+<div class="row justify-content-center">
+
+                <div class="col-lg-5 mb-5 mb-lg-0">
+                    <center> <h3>Take Appointment </h3></center>
+
+                    <form action="" method="POST" >{% csrf_token %}
+
+                        {{ form|bootstrap }}
+
+                        <div class="row form-group">
+                            <div class="col-md-12">
+                                <input type="submit" value="Submit" class="btn  btn-md text-white" style="background-color:  #eba658">
+                            </div>
+                        </div>
+
+
+                    </form>
+                </div>
+
+            </div>
+        </div>
+
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block title %}Doctor Details{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+    <h1>{{ doctor.first_name }} {{ doctor.last_name }}</h1>
+    <p><strong>Email:</strong> {{ doctor.email }}</p>
+    <p><strong>Phone:</strong> {{ doctor.phone_number|default:"N/A" }}</p>
+    <p><strong>Gender:</strong> {{ doctor.gender|default:"N/A" }}</p>
+</div>
+{% endblock %}

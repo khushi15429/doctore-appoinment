@@ -1,0 +1,198 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Dento - Dentist &amp; Medical HTML Template">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <!-- Title -->
+  <title>Doc.Point {% block title %} {% endblock %}</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="{% static 'img/istockphoto-1125598810-612x612.jpg' %}">
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="{% static 'style.css' %}">
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+<style>
+  .nav-link {
+    color: white !important;
+  }
+  .nav-link:hover {
+    text-decoration: underline;
+  }
+</style>
+
+    {% block styles %} {% endblock %}
+
+   
+
+</head>
+
+<body>
+   {% include 'nav.html' %}
+
+  <!-- ***** Header Area End ***** -->
+      {% block content %}
+  {% endblock  %}
+  <!-- ***** Welcome Area Start ***** -->
+
+  <!-- ***** Blog Area End ***** -->
+
+  <!-- ***** Footer Area Start ***** -->
+   <footer class="footer-area container-fluid" style="background-color:#eba658 ; height: inherit;" >   
+    <div class="container">
+      <h4 class="mb-4" style="text-align: center;">  <a  href="{% url 'appointment:home' %}" class="d-block mb-4"><img src="{% static 'img/logo1.png' %}" alt="" width="50px" height="50px">&nbsp;<span style="color:white;font-weight: bold; font-size:large;">Doc.Point</span></a></h4>
+      <h4 style="color:white;font-weight: bold; text-align: center;">Your Health, Our Priority — Book Appointments with Trusted Doctors</h4>
+  
+      <!-- Navigation links -->
+      <ul class="nav justify-content-center mb-4">
+        <li class="nav-item">
+          <a class="nav-link text-secondary px-3" href="{% url 'appointment:home' %}">HOME</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-secondary px-3" href="{% url 'appointment:service' %}">SERVICES</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-secondary px-3" href="{% url 'appointment:home' %}">ABOUT</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-secondary px-3" href="{% url 'appointment:search' %}">DOCTORS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-secondary px-3" href="{% url 'appointment:service' %}">BLOG</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-secondary px-3" href="Tel-6263635711">CONTACT</a>
+        </li>
+      </ul>
+  
+      <!-- Social icons -->
+      <div class="mb-4" style="text-align: center;">
+        <a href="#" data-toggle="tooltip" data-placement="top" title="Twitter"><i class="fa fa-twitter"></i></a>&nbsp;
+        <a href="#" data-toggle="tooltip" data-placement="top" title="Google Plus"><i class="fa fa-google-plus"></i></a>&nbsp;
+        <a href="#" data-toggle="tooltip" data-placement="top" title="Linkedin"><i class="fa fa-linkedin"></i></a>&nbsp;
+        <a href="#" data-toggle="tooltip" data-placement="top" title="Pinterest"><i class="fa fa-pinterest"></i></a>&nbsp;
+      </div>
+  
+      <!-- Copyright -->
+      <p class="text-muted small mb-0" style="text-align: center;">
+        Copyright ©2025 All rights reserved |
+         <i class="fa fa-heart text-danger"></i> by 
+        <a href="#" class="text-success text-decoration-none">doc.Point.com</a>
+      </p>
+    </div>       
+       <!-- <div class="row">  -->
+        <!-- Single Footer Widget -->
+        <!-- <div class="col-12 col-sm-6 col-lg-4">
+          <div class="single-footer-widget">
+            <a  href="{% url 'appointment:home' %}" class="d-block mb-4"><img src="{% static 'img/logo1.png' %}" alt="" width="50px" height="50px">&nbsp;<span style="color:white;font-weight: bold; font-size:large;">Doc.Point</span></a>
+
+            <div class="footer-contact">
+                 <p> We Believe Everyone Should Have Easy Access To Great Medical Care</p>
+              <p> Ujjain</p>
+              <p> +91 01798128...</p>
+              <p> infodocpoint@.com</p>
+            </div>
+          </div>
+        </div> -->
+
+        <!-- Single Footer Widget -->
+        <!-- <div class="col-12 col-sm-6 col-lg">
+          <div class="single-footer-widget"> -->
+            <!-- Widget Title -->
+            <!-- <h5 class="widget-title">Opening Hours</h5> -->
+
+            <!-- Opening Hours -->
+            <!-- <ul class="opening-hours">
+              <li><span>Mon-Wed</span> <span>8.00 AM-10.00 PM</span></li>
+              <li><span>Thu-Fri</span> <span>8.00 AM-10.00 PM</span></li>
+              <li><span>Sat</span> <span>8.00 AM-10.00 PM</span></li>
+              <li><span>Sun</span> <span>8.00 AM-10.00 PM</span></li>
+              <li><span>Holiday</span> <span>Closed</span></li>
+            </ul>
+          </div>
+        </div> -->
+
+        <!-- Single Footer Widget -->
+        <!-- <div class="col-12 col-sm-6 col-lg">
+          <div class="single-footer-widget"> -->
+            <!-- Widget Title -->
+            <!-- <h5 class="widget-title">Quick Link</h5>
+
+            <nav>
+              <ul class="quick-links">
+                <li><a href="{% url 'appointment:home' %}">About</a></li>
+              
+                <li><a href="{% url 'appointment:home' %}"></a></li>
+
+                <li><a href="{% url 'appointment:service' %}">Services</a></li>
+               
+              </ul>
+            </nav>
+          </div>
+        </div> -->
+
+        <!-- Single Footer Widget -->
+        <!-- <div class="col-12 col-sm-6 col-lg">
+          <div class="single-footer-widget"> -->
+            <!-- Widget Title -->
+            <!-- <h5 class="widget-title">Newsletter</h5>
+
+            <p>We will send out weekly newest article and some great offers</p> -->
+            <!-- Newsletter Form -->
+            <!-- <div class="footer-newsletter-form">
+              <form action="#" method="post">
+                <input type="email" name="nl-email" value="" placeholder="Email Address">
+                <button type="submit"><i class="fa fa-paper-plane" aria-hidden="true"></i></button>
+              </form>
+            </div> -->
+
+            <!-- Social Info -->
+            <!-- <div class="footer-social-info">
+
+              <a href="#" data-toggle="tooltip" data-placement="top" title="Twitter"><i class="fa fa-twitter"></i></a>
+              <a href="#" data-toggle="tooltip" data-placement="top" title="Google Plus"><i class="fa fa-google-plus"></i></a>
+              <a href="#" data-toggle="tooltip" data-placement="top" title="Linkedin"><i class="fa fa-linkedin"></i></a>
+              <a href="#" data-toggle="tooltip" data-placement="top" title="Pinterest"><i class="fa fa-pinterest"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div> -->
+
+    <!-- Copywrite Area -->
+  
+<!-- Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | Made with <i class="fa fa-heart-o" aria-hidden="true"></i> by <a  target="_blank" style="color: antiquewhite;">Doc.Point</a> -->
+<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
+          <!-- </div>
+        </div>
+      </div>
+    </div> -->
+  </footer>
+  <!-- ***** Footer Area End ***** -->
+
+  <!-- ******* All JS ******* -->
+  <!-- jQuery js -->
+  <script src="{% static 'js/jquery.min.js' %}"></script>
+  <!-- Popper js -->
+  <script src="{% static 'js/popper.min.js' %}"></script>
+  <!-- Bootstrap js -->
+  <script src="{% static 'js/bootstrap.min.js' %}"></script>
+  <!-- All js -->
+  <script src="{% static 'js/dento.bundle.js' %}"></script>
+  <!-- Active js -->
+  <script src="{% static 'js/default-assets/active.js' %}"></script>
+
+
+   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+   <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
+   {% block javascripts %} {% endblock %}
+</body>
+
+</html>
